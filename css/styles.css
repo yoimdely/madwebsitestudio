@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #fff;
+  color: #111;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.header img { height: 50px; }
+.header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.header nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #111;
+}
+.header nav a:hover { color: #007bff; }
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+.hero h1 { font-size: 36px; font-weight: 800; }
+.hero p { font-size: 18px; color: #444; }
+.hero-image img { max-width: 400px; }
+.packages {
+  padding: 60px;
+  background: #f3f3f3;
+  text-align: center;
+}
+.package-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.package {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 280px;
+}
+.package h3 { font-size: 22px; }
+.old-price { text-decoration: line-through; color: #777; }
+.price { font-size: 20px; font-weight: 700; color: #007bff; }
+.hit { border: 2px solid #007bff; }
+.hit-badge {
+  background: #007bff;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.types { padding: 60px; }
+.types-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.type-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.contacts { padding: 60px; background: #f3f3f3; }
+.contacts-grid {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.contact-left, .contact-right { flex: 1; }
+.contact-left p, .contact-right p { margin: 5px 0; }
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.contact-form input, .contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.contact-form button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.contact-form button:hover { background: #0056b3; }
+.success-message {
+  display: none;
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 600;
+  color: green;
+}

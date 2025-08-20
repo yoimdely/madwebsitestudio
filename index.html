@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAD — Make A Difference</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="images/MAD.png">
+  <!-- Шрифт Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Хедер -->
+  <header class="header">
+    <div class="logo">
+      <img src="images/MAD.png" alt="MAD Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#packages">Пакеты</a></li>
+        <li><a href="#types">Типы сайтов</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Герой -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Мы создаём сайты, которые повышают эффективность бизнеса</h1>
+      <p>Агентство MAD — ваш надёжный партнёр в digital.</p>
+    </div>
+    <div class="hero-image">
+      <img src="images/laptop-hero.jpg" alt="Ноутбук">
+    </div>
+  </section>
+
+  <!-- Пакеты -->
+  <section id="packages" class="packages">
+    <h2>Наши пакеты</h2>
+    <div class="package-grid">
+      <div class="package">
+        <h3>Старт</h3>
+        <p class="old-price">35 000₽</p>
+        <p class="price">29 750₽</p>
+        <ul>
+          <li>Современный дизайн</li>
+          <li>Адаптивная вёрстка</li>
+          <li>Базовое SEO</li>
+        </ul>
+      </div>
+
+      <div class="package hit">
+        <div class="hit-badge">Хит</div>
+        <h3>Рост</h3>
+        <p class="old-price">60 000₽</p>
+        <p class="price">51 000₽</p>
+        <ul>
+          <li>Продвинутое SEO</li>
+          <li>Сайт на первом месте поиска</li>
+          <li>Поддержка 1 месяц</li>
+        </ul>
+      </div>
+
+      <div class="package">
+        <h3>Флагман</h3>
+        <p class="old-price">110 000₽</p>
+        <p class="price">93 500₽</p>
+        <ul>
+          <li>Уникальный дизайн</li>
+          <li>SEO + продвижение</li>
+          <li>Поддержка 3 месяца</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Типы сайтов -->
+  <section id="types" class="types">
+    <h2>Типы сайтов, которые мы можем создать</h2>
+    <div class="types-grid">
+      <div class="type-card">➡️ <strong>Лендинг</strong><p>Одностраничный сайт для презентации продукта или услуги.</p></div>
+      <div class="type-card">🏢 <strong>Корпоративный сайт</strong><p>Представительство компании в интернете с описанием услуг и команды.</p></div>
+      <div class="type-card">🛒 <strong>Интернет-магазин</strong><p>Продажа товаров онлайн с удобной корзиной и оплатой.</p></div>
+      <div class="type-card">📰 <strong>Медиасайт</strong><p>Портал для публикации статей, новостей, блогов.</p></div>
+      <div class="type-card">🎤 <strong>Портфолио / личный сайт</strong><p>Сайт для специалистов, экспертов и творческих людей.</p></div>
+      <div class="type-card">📚 <strong>Образовательная платформа</strong><p>Онлайн-обучение с курсами, уроками и тестами.</p></div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contacts" class="contacts">
+    <h2>Контакты</h2>
+    <div class="contacts-grid">
+      <div class="contact-left">
+        <p>📨 Почта: <a href="mailto:madwebsitestudio@gmail.com">madwebsitestudio@gmail.com</a></p>
+      </div>
+      <div class="contact-right">
+        <p>✈️ TG: <a href="https://t.me/madwebstudio" target="_blank">@madwebstudio</a></p>
+        <p>📞 Телефон: <a href="tel:+79952631448">+7 995 263 14 48</a></p>
+      </div>
+    </div>
+
+    <!-- Форма -->
+    <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+      <input type="hidden" name="access_key" value="bb3edcbc-ed70-4eb4-986b-637eb896edac">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="email" name="email" placeholder="Ваш Email" required>
+      <input type="text" name="company" placeholder="Компания">
+      <textarea name="message" placeholder="Опишите задачу" required></textarea>
+      <button type="submit">Отправить</button>
+    </form>
+
+    <div class="success-message" id="successMessage">✅ Ваша заявка успешно отправлена!</div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
